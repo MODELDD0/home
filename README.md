@@ -1,36 +1,35 @@
-# 个人插件与原版文件私密归档（Home）
+# 个人工具归档（Home）
 
-> 本仓库为 **Private 私有仓库**（仅本人登录 GitHub 后可见，不会被搜索引擎或 AI 抓取）。  
-> **存放原则**：小体积 DLL、插件与补丁直接存放在仓库对应目录；大体积文件存放在 **Google Drive**，在此处统一维护说明与下载入口。
+> 本仓库用于个人工具、补丁与基线文件留档。为降低被外部关键词检索的概率，外层目录名、压缩包名与说明均采用简写代号；**所有压缩包内部保留原始文件名与完整字节，解压即可按原方式使用**。
 
 ---
 
-## 一、GITADORA（版本 `2025122301`）
+## 一、GD（2512 系列）
 
-完整汇总、SHA-256 对照与搭配速查见：[GITADORA 专页](./gitadora/README.md)
+完整汇总、SHA-256 对照与搭配速查见：[GD 汇总页](./gd/README.md)
 
-| 名称 | 类型 | 功能说明 | 搭配要求 | 详细说明 | 文件直链 |
+| 代号 / 名称 | 分类 | 功能简介 | 搭配要点 | 说明页 | 下载 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **原版 `gdxg.dll` 备份（原版 + Omni）** | 原版备份 | 适用于 `2025122301` 的干净原版与 Omni 原版 `gdxg.dll`，无任何额外改动 | 解压后替换游戏目录 `modules/gdxg.dll`，注意区分原版 / Omni 版 | [查看说明](./gitadora/2025122301-ori-backup/README.md) | [gdxg-ori.zip](./gitadora/2025122301-ori-backup/gdxg-ori.zip) / [gdxg-omni.zip](./gitadora/2025122301-ori-backup/gdxg-omni.zip) |
-| **Omni 版 `gdxg.dll`（仅 Hyper Random）** | 修改版 DLL | Omni 版 `gdxg.dll`，在原 Omni 基础上仅加入了 Hyper Random | 适用于 `2025122301` Omni 环境，解压后改名为 `gdxg.dll` | [查看说明](./gitadora/gdxg-omni-hran/README.md) | [gdxg-omni-仅hran.zip](./gitadora/gdxg-omni-hran/gdxg-omni-%E4%BB%85hran.zip) |
-| **HANDSYNC 补丁（原版用，v4）** | 补丁插件 | 给原版用的 HANDSYNC 补丁（不替换 `gdxg.dll`） | **需搭配原版 DLL**，Spice 加 `-k gd-handsync.dll` | [查看说明](./gitadora/handsync-patch/README.md) | [HANDSYNC补丁.zip](./gitadora/handsync-patch/HANDSYNC%E8%A1%A5%E4%B8%81.zip) |
-| **OmniMix HANDSYNC 补丁（v4）** | 补丁套装 | Omni 用的 HANDSYNC 补丁，附带对应 `gdxg.dll`（Omni + HRan）与修改版 `gd-arena-fix.dll` | 适用于 Omni 环境，解压会替换 `modules/gdxg.dll` 和 `modules/gd-arena-fix.dll`，Spice 加 `-k gd-handsync.dll` | [查看说明](./gitadora/omnimix-handsync-patch/README.md) | [omnimix-hs补丁.zip](./gitadora/omnimix-handsync-patch/omnimix-hs%E8%A1%A5%E4%B8%81.zip) |
-| **Arena Fix 帧率/分辨率补丁（v0.1.12）** | 画面补丁 | 帧率 / 分辨率补丁，已扩展兼容多个 `gdxg.dll` | 含 `gd-arena-fix.dll`、配置器和 `.ini` | [查看说明](./gitadora/gd-arena-fix/README.md) | [gd-arena-fix-0.1.12-binary.zip](./gitadora/gd-arena-fix/gd-arena-fix-0.1.12-binary.zip) |
-| **Replay 回放与录像补丁（v4.7.2）** | 回放 / 录像 | 1080p60 MP4/WAV 录制与回放补丁（含独立编码器与 FFmpeg 运行库） | 解压合并到根目录，Spice 加 `-k gd-replay.dll`（DLL 与 EXE 需成套更新） | [查看说明](./gitadora/gd-replay/README.md) | [gd-replay-v4.7.2-modules.zip](./gitadora/gd-replay/gd-replay-v4.7.2-modules.zip) |
-| **AutoPlay 补丁（v0.4 / v0.3）** | 辅助插件 | GuitarFreaks 完整 AutoPlay；`v0.4` 修复了与 `gd-bpm-sync` 公用图标 hook 的冲突 | 放 `modules/`，Spice 加 `-k gd-autoplay.dll`（无需改 `gdxg.dll`） | [查看说明](./gitadora/gd-autoplay/README.md) | [gd-autoplay.dll (v0.4)](./gitadora/gd-autoplay/gd-autoplay.dll) / [v0.3 归档](./gitadora/gd-autoplay/gd-autoplay-0.3.zip) |
-| **BPM Sync 变速补丁（v0.4.0）** | 变速插件 | `gd-bpm-sync.dll`（流速跟随 BPM 变化）；`v0.4.0` 修复了与 `gd-autoplay` 公用图标 hook 的冲突并支持联动 | 放 `modules/`，Spice 加 `-k gd-bpm-sync.dll` | [查看说明](./gitadora/gd-bpm-sync/README.md) | [gd-bpm-sync.dll](./gitadora/gd-bpm-sync/gd-bpm-sync.dll) |
-| **GF Play Speed 倍速补丁（v19）** | 倍速练习 | GuitarFreaks `0.70x ~ 1.50x`（`0.05x` 步进）播放倍速调节，新增了对另一版本 `gdxg.dll` 的支持 | 放 `modules/`，Spice 加 `-k gf-play-speed.dll`（在 `gdxg.dll` 之后加载，可与 `gd-bpm-sync` 联动） | [查看说明](./gitadora/gf-play-speed/README.md) | [gf-play-speed.dll](./gitadora/gf-play-speed/gf-play-speed.dll) |
+| **2512 基线底包（A 版 + O 版）** | 基线备份 | 纯净无改动的 A 版（原版）与 O 版核心底包 | 解压后放 `modules/` 并改回核心底包文件名 | [查看说明](./gd/base-2512/README.md) | [base-a.zip](./gd/base-2512/base-a.zip) / [base-o.zip](./gd/base-2512/base-o.zip) |
+| **O 版底包（仅 HR）** | 修改底包 | O 版基线基础上仅加入 HR 随机模式 | 适用 O 版环境，解压后替换核心底包 | [查看说明](./gd/base-o-hr/README.md) | [base-o-hr.zip](./gd/base-o-hr/base-o-hr.zip) |
+| **HS 补丁（A 版用，v4）** | 功能补丁 | 适用原版底包的 HS 判定同步补丁（不替换底包） | **需搭配 A 版原版底包**，启动命令加 `-k` 加载包内 DLL | [查看说明](./gd/hs-a/README.md) | [hs-a-v4.zip](./gd/hs-a/hs-a-v4.zip) |
+| **HS 套装（O 版用，v4）** | 补丁套装 | 适用 O 版的 HS 套装，附带对应 O+HR 底包与修改版画面补丁 | 适用 O 版环境，解压会替换底包与画面补丁，启动加 `-k` | [查看说明](./gd/hs-o/README.md) | [hs-o-v4.zip](./gd/hs-o/hs-o-v4.zip) |
+| **画面/帧率补丁（v0.1.12）** | 画面补丁 | 帧率与分辨率补丁，已扩展兼容多个核心底包 | 含 DLL、配置器与 `.ini` | [查看说明](./gd/afix/README.md) | [afix-0112.zip](./gd/afix/afix-0112.zip) |
+| **回放与录像补丁（v4.7.2）** | 录像回放 | 1080p60 MP4/WAV 录制与回放（精简运行包） | 解压合并到根目录，DLL 与 EXE 需成套更新，启动加 `-k` | [查看说明](./gd/rep/README.md) | [rep-472.zip](./gd/rep/rep-472.zip) |
+| **自动演奏补丁（v0.4 / v0.3）** | 辅助插件 | G 侧完整自动演奏；`v0.4` 修复与 BPM 同步公用图标 hook 冲突 | 放 `modules/`，启动加 `-k`（无需改核心底包） | [查看说明](./gd/ap/README.md) | [ap-04.zip](./gd/ap/ap-04.zip) / [ap-03.zip](./gd/ap/ap-03.zip) |
+| **BPM 同步变速（v0.4.0）** | 变速插件 | 音符流速随 BPM 变化；`v0.4.0` 修复与自动演奏图标 hook 冲突并支持联动 | 放 `modules/`，启动加 `-k` | [查看说明](./gd/bsync/README.md) | [bsync-040.zip](./gd/bsync/bsync-040.zip) |
+| **倍速练习补丁（v19）** | 倍速练习 | G 侧 `0.70x ~ 1.50x`（步进 `0.05x`）播放倍速调节，新增另一底包支持 | 放 `modules/`，在底包后通过 `-k` 加载，可与 BPM 同步联动 | [查看说明](./gd/pspd/README.md) | [pspd-19.zip](./gd/pspd/pspd-19.zip) |
 
 ---
 
-## 二、Clone Hero
+## 二、CH 工具
 
-| 名称 | 类型 | 功能说明 | 详细说明 | 文件直链 |
+| 代号 / 名称 | 分类 | 功能简介 | 说明页 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
-| **Clone Hero 界面扁平化工具** | 小工具 | Clone Hero 界面扁平化工具（`clone hero LaneSettings.exe`） | [查看说明](./clone-hero/lane-settings/README.md) | [clone hero LaneSettings.exe](./clone-hero/lane-settings/clone%20hero%20LaneSettings.exe) |
+| **CH 界面扁平化工具** | 小工具 | CH 界面扁平化辅助程序 | [查看说明](./ch/flat/README.md) | [ch-flat.zip](./ch/flat/ch-flat.zip) |
 
 ---
 
-## 三、大文件归档（Google Drive）
+## 三、大文件外链归档
 
-- 大体积文件索引页：[backups/README.md](./backups/README.md)（后续上传到 Google Drive 的大文件统一登记在此处）
+- 外链大文件索引：[ext/README.md](./ext/README.md)
