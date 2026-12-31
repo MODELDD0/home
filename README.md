@@ -11,8 +11,8 @@
 
 | 名称 | 类型 | 功能说明 | 搭配要求 | 详细说明 | 文件直链 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **原版 `gdxg.dll` 备份（原版 + Omni）** | 原版备份 | 适用于 `2025122301` 的干净原版与 Omni 原版 `gdxg.dll`，无任何额外改动 | 替换游戏目录 `modules/gdxg.dll` 时注意区分原版 / Omni 版 | [查看说明](./gitadora/2025122301-ori-backup/README.md) | [gdxg-ori.dll](./gitadora/2025122301-ori-backup/gdxg-ori.dll) / [gdxg-omni.dll](./gitadora/2025122301-ori-backup/gdxg-omni.dll) |
-| **Omni 版 `gdxg.dll`（仅 Hyper Random）** | 修改版 DLL | Omni 版 `gdxg.dll`，在原 Omni 基础上仅加入了 Hyper Random | 适用于 `2025122301` Omni 环境，使用前改名为 `gdxg.dll` | [查看说明](./gitadora/gdxg-omni-hran/README.md) | [gdxg-omni-仅hran.dll](./gitadora/gdxg-omni-hran/gdxg-omni-%E4%BB%85hran.dll) |
+| **原版 `gdxg.dll` 备份（原版 + Omni）** | 原版备份 | 适用于 `2025122301` 的干净原版与 Omni 原版 `gdxg.dll`，无任何额外改动 | 解压后替换游戏目录 `modules/gdxg.dll`，注意区分原版 / Omni 版 | [查看说明](./gitadora/2025122301-ori-backup/README.md) | [gdxg-ori.zip](./gitadora/2025122301-ori-backup/gdxg-ori.zip) / [gdxg-omni.zip](./gitadora/2025122301-ori-backup/gdxg-omni.zip) |
+| **Omni 版 `gdxg.dll`（仅 Hyper Random）** | 修改版 DLL | Omni 版 `gdxg.dll`，在原 Omni 基础上仅加入了 Hyper Random | 适用于 `2025122301` Omni 环境，解压后改名为 `gdxg.dll` | [查看说明](./gitadora/gdxg-omni-hran/README.md) | [gdxg-omni-仅hran.zip](./gitadora/gdxg-omni-hran/gdxg-omni-%E4%BB%85hran.zip) |
 | **HANDSYNC 补丁（v4）** | 补丁插件 | 给原版用的 HANDSYNC 补丁（含 `gd-handsync.dll` 与界面 `.ifs`） | **需搭配原版 DLL**，并在 Spice 启动命令中添加 `-k gd-handsync.dll` | [查看说明](./gitadora/handsync-patch/README.md) | [HANDSYNC补丁.zip](./gitadora/handsync-patch/HANDSYNC%E8%A1%A5%E4%B8%81.zip) |
 
 ---
