@@ -19,6 +19,7 @@
 | **自动演奏补丁（v0.4 / v0.3）** | 辅助插件 | G 侧完整自动演奏；`v0.4` 修复与 BPM 同步公用图标 hook 冲突 | 放 `modules/`，启动加 `-k`（无需改核心底包） | [查看说明](./gd/ap/README.md) | [ap-04.zip](./gd/ap/ap-04.zip) / [ap-03.zip](./gd/ap/ap-03.zip) |
 | **BPM 同步变速（v0.4.0）** | 变速插件 | 音符流速随 BPM 变化；`v0.4.0` 修复与自动演奏图标 hook 冲突并支持联动 | 放 `modules/`，启动加 `-k` | [查看说明](./gd/bsync/README.md) | [bsync-040.zip](./gd/bsync/bsync-040.zip) |
 | **倍速练习补丁（v19）** | 倍速练习 | G 侧 `0.70x ~ 1.50x`（步进 `0.05x`）播放倍速调节，新增另一底包支持 | 放 `modules/`，在底包后通过 `-k` 加载，可与 BPM 同步联动 | [查看说明](./gd/pspd/README.md) | [pspd-19.zip](./gd/pspd/pspd-19.zip) |
+| **启动器（DLL 管理）** | 启动管理 | 统一管理启动时加载的各类插件 DLL，省去手改启动脚本 | 搭配 `modules/` 下的各类外挂插件使用 | [查看说明](./gd/launcher/README.md) | [launch.zip](./gd/launcher/launch.zip) |
 
 ---
 
