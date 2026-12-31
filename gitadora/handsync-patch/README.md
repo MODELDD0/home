@@ -19,7 +19,7 @@
 
 1. **前置准备**：退出游戏和 Spice，备份压缩包内同路径的已有文件，再将压缩包解压到**游戏根目录**。
 2. **DLL 搭配**：本补丁包**不替换** `modules/gdxg.dll`。
-   - 个人备注：主要给原版使用，搭配 [`gdxg-ori.dll`](../2025122301-ori-backup/gdxg-ori.dll)（SHA-256 前缀 `0ed4aabc`）。
+   - 个人备注：主要给原版使用，搭配 [`gdxg-ori.zip`](../2025122301-ori-backup/gdxg-ori.zip) 解压出的 `gdxg-ori.dll`（SHA-256 前缀 `0ed4aabc`）。
    - 包内文档注明支持的完整 `gdxg.dll` SHA-256 前缀：
      - `0ed4aabc`：原版 Delta
      - `fd1c7209`：OmniMix 备份版
