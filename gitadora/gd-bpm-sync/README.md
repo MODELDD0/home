@@ -20,8 +20,9 @@
 - **存放位置**：将 `gd-bpm-sync.dll` 放入游戏目录的 `modules/` 文件夹下。
 - **加载方式**：在 Spice 启动命令中通过 `-k gd-bpm-sync.dll` 加载。
 - **日志验证**：启动后会记录到 `effects.log`（含 `gd-chart-effects 0.4.0 start; BPM SYNC OFF`）。
-- **联动特性（`v0.4.0`）**：新增 `GDBpmSlotV1` 接口，可与 [`gf-play-speed.dll`](../gf-play-speed/README.md) 配合使用，并识别 `gd-autoplay.dll`。
-- **补充备注**：*（待补充游戏内开关位置、适用 `gdxg.dll` 版本及具体注意事项）*
+- **更新与联动（`v0.4.0`）**：
+  - 解决了与 [`gd-autoplay.dll` (`v0.4`)](../gd-autoplay/README.md) 公用图标 hook 的冲突问题，两者可同时加载共存。
+  - 新增 `GDBpmSlotV1` 接口，可与 [`gf-play-speed.dll`](../gf-play-speed/README.md) 配合联动。
 
 ---
 

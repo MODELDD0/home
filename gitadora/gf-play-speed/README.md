@@ -15,14 +15,13 @@
 
 ---
 
-## 使用与搭配要点
+## 使用与更新备注
 
 - **存放位置**：将 `gf-play-speed.dll` 放入游戏目录的 `modules/` 文件夹下。
 - **加载方式**：在 Spice 启动命令中通过 `-k gf-play-speed.dll` 加载（需在加载 `gdxg.dll` 之后）。
 - **缓存目录**：支持 `/speed_cache`（可通过 `gf-play-speed-cache-root.txt` 自定义缓存根目录）。
 - **联动插件**：内置 `GDBpmSlotV1`，可与 [`gd-bpm-sync.dll` (`v0.4.0`)](../gd-bpm-sync/README.md) 配合使用。
-- **适用 DLL 校验**：若遇到 `unsupported gdxg.dll hash/image; no game hooks installed` 提示，说明当前 `modules/gdxg.dll` 哈希未在支持列表中。
-- **补充备注**：*（待补充具体适用哪几个 `gdxg.dll`、游戏内设置菜单页码/入口、以及与 `gd-bpm-sync` / `gd-autoplay` 同开时的注意事项）*
+- **本次更新备注（2026-12-31）**：新增了对另一版本 `gdxg.dll` 的支持（如遇到 `unsupported gdxg.dll hash/image; no game hooks installed` 提示，说明当前 `modules/gdxg.dll` 哈希不在支持列表中）。
 
 ---
 
