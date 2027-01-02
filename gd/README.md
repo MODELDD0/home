@@ -25,7 +25,7 @@
 | [自动演奏（v0.4）](./ap/README.md) | [`ap-04.zip`](./ap/ap-04.zip) | 0.09 MB | `A8A3C443`（内含 DLL） | G 侧完整自动演奏，`v0.4` 修复与 BPM 同步图标 hook 冲突（另保留 `v0.3`） |
 | [BPM 同步（v0.4.0）](./bsync/README.md) | [`bsync-040.zip`](./bsync/bsync-040.zip) | 0.16 MB | `B3E1FB3E`（内含 DLL） | 流速跟随 BPM 变化，`v0.4.0` 修复与自动演奏图标 hook 冲突并支持与倍速联动 |
 | [倍速练习（v19）](./pspd/README.md) | [`pspd-19.zip`](./pspd/pspd-19.zip) | 0.14 MB | `55709AE8`（内含 DLL） | G 侧 `0.70x ~ 1.50x`（`0.05x` 步进），新增对另一底包版本的支持 |
-| [启动器（DLL 管理）](./launcher/README.md) | [`launch.zip`](./launcher/launch.zip) | 0.02 MB | `0660E337`（内含 EXE） | 管理启动时加载的各类外挂 DLL，省去手动改启动参数 |
+| [启动器（DLL 管理）](./launcher/README.md) | [`launch.zip`](./launcher/launch.zip) | 0.02 MB | `EAB667F8`（内含 EXE） | 管理启动时加载的各类外挂 DLL，省去手动改启动参数 |
 
 ---
 
